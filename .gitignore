@@ -1,0 +1,36 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+
+# Build directories
+target/
+**/target/
+dist/
+**/dist/
+build/
+**/build/
+
+# Local env files
+.env
+**/.env
+.env.local
+.env.*.local
+
+# IDE and System files
+.metadata/
+**/.metadata/
+.vscode/
+.idea/
+.settings/
+.project
+.classpath
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
